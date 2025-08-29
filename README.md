@@ -1,5 +1,5 @@
 ### Live hosted URL:
-https://qkart-backend-experss.onrender.com/
+https://qkart-fullstack-e960.onrender.com/
 
 # QKart Backend
 
